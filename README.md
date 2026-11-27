@@ -1,16 +1,18 @@
-## Hi there 👋
+<h3 align="center">João Lucas Frota Aguiar | 💻 FullStack Developer</h3>
 
-<!--
-**jlucasfrota20/jlucasfrota20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
+</div>
 
-Here are some ideas to get you started:
+<div align="center">
+  <a href="https://www.linkedin.com/in/jlucasfrota20/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+***
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,tailwind,react,vite,vitest,cypress,jest"/><br>
+  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,python,fastapi,mysql,postgresql"/><br>
+  <img src="https://skillicons.dev/icons?i=docker,aws,linux,vercel,supabase"/>
+</div>
